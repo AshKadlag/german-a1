@@ -1,108 +1,41 @@
-# German A1 Study Guide — English & Marathi (मराठी)
+# German A1 Study Guide: English and Marathi (मराठी)
 
-**Free online German A1 vocabulary list with Marathi translations** — built for Indian students learning German from scratch.
+A free web app with 300 German A1 words, flashcards and exam practice, translated into English and Marathi. No login and no install.
 
-🔗 **Live app:** https://ashkadlag.github.io/german-a1  
-📖 **Blog:** [Best German A1 vocabulary list with Marathi translations](https://ashkadlag.github.io/german-a1/blog.html)
+**[Open the live app](https://ashkadlag.github.io/german-a1/)** | [Read the story behind it](https://ashkadlag.github.io/german-a1/blog.html)
 
----
+## Why I built it
 
-## What is this?
+When I prepared for my German A1 exam, every resource I found translated into English only. I was translating twice in my head: German to English, then English to Marathi. So I built my own guide, passed the exam after about a week of studying, and shared it for other Marathi speakers.
 
-A self-contained, no-install web app for German A1 exam preparation. Every word comes with **English AND Marathi (मराठी) translations** — making it one of the very few German study tools designed specifically for Marathi-speaking students in India or abroad.
+## What you can do
 
-- ✅ **300 essential A1 words** across 22 topic categories
-- ✅ Marathi (मराठी) + English translations for every word
-- ✅ Flashcard practice with flip animations
-- ✅ Hören (listening) exam practice with audio playback
-- ✅ Sprechen (speaking) exam simulation cards
-- ✅ Schreiben (writing) — formal & informal letter templates
-- ✅ Works offline after first load — no app to install
-- ✅ 100% free, no login required
+- **Learn 300 words** in 22 topics, with English and Marathi translations
+- **Practise with flashcards** and choose English or Marathi on the front
+- **Train for listening and reading** (Hören and Lesen), with German audio
+- **Practise speaking** (Sprechen) with exam-style cards
+- **Prepare for writing** (Schreiben) with formal and informal letter templates
+- **Follow a one-hour study plan** and see how the exam is structured
 
----
+## Product decisions
 
-## Who is this for?
-
-- 🇮🇳 Indian students preparing for German A1 (Goethe / TELC / ÖSD)
-- Marathi speakers moving to Germany, Austria, or Switzerland
-- Students in Pune, Mumbai, Nagpur learning German for work or study abroad
-- Anyone who learns better with their mother tongue alongside German
-
----
-
-## Vocabulary categories
-
-| Category | Words |
+| Decision | Why |
 |---|---|
-| Greetings | 20 |
-| People & Family | 18 |
-| Self Introduction | 16 |
-| Numbers | 34 |
-| Question Words | 12 |
-| Modal Verbs | 6 |
-| Adverbs | 10 |
-| Common Verbs I | 18 |
-| Common Verbs II | 12 |
-| Common Verbs III | 10 |
-| Places | 12 |
-| Travel | 10 |
-| Food & Drink | 20 |
-| Shopping | 12 |
-| Home & Rooms | 14 |
-| Everyday Objects | 8 |
-| Health | 12 |
-| Weather | 10 |
-| Adjectives | 16 |
-| Leisure | 10 |
-| Colours | 8 |
-| Key Phrases | 12 |
+| Marathi next to German | Removes the extra step of translating through English |
+| No login or install | Learners can start in seconds |
+| Audio from the browser | Free to run, with no outside audio service |
+| One HTML page without a framework | Simple to host and easy to change |
 
----
+## How it works
 
-## App features
+Plain HTML, CSS and JavaScript, hosted on GitHub Pages. German audio uses the browser's Web Speech API, so the voice depends on your device.
 
-### 📚 Vocabulary
-Browse all 300 words by category. Each card shows the German word, its English translation, and the Marathi translation (मराठी). Flip cards to test yourself.
+To run it yourself, download the repository and open `index.html` in a browser.
 
-### 🎯 Exam Practice
-- **Lesen** — reading comprehension exercises
-- **Hören** — listening exercises with built-in audio (uses your device's text-to-speech, no external service needed)
-- **Schreiben** — writing exercises
+## Help improve it
 
-### ✍️ Schreiben
-Formal and informal letter-writing templates for the A1 Schreiben exam part. Covers the standard German letter format with common phrases in German and English.
+Found a wrong translation or a missing word? [Open an issue](https://github.com/AshKadlag/german-a1/issues) or send a pull request.
 
-### 🗣️ Sprechen
-60+ speaking practice cards simulating the A1 oral exam — introducing yourself, asking questions, and responding.
+## About me
 
----
-
-## SEO keywords
-
-`German A1 Marathi`, `German vocabulary Marathi translation`, `German A1 for Indian students`, `German A1 मराठी`, `learn German in Marathi`, `German A1 vocabulary list`, `German A1 exam preparation India`, `Deutsch A1 Marathi`, `German words with Marathi meaning`, `A1 Deutsch Vokabeln Marathi`
-
----
-
-## Tech stack
-
-- Pure HTML + CSS + JavaScript — zero dependencies, zero frameworks
-- Google Fonts (Noto Sans Devanagari for Marathi script rendering)
-- Web Speech API for German audio pronunciation
-- Hosted on GitHub Pages — free forever
-
----
-
-## Contribute
-
-Found a translation error or want to add more words? Open an issue or pull request — contributions welcome.
-
----
-
-## About
-
-Made by **[Aishwarya Kadlag](https://www.linkedin.com/in/aishwarya-kadlag)** — a Marathi-speaking engineer who couldn't find a good German A1 resource with Marathi translations, so built one.
-
----
-
-*Free German A1 study guide with Marathi translations. No login. No app. Just open and learn.*
+I'm [Aishwarya Kadlag](https://www.linkedin.com/in/aishwarya-kadlag-2109), a product manager for AI and data products in Germany. More of my work is on [my website](https://ashkadlag.github.io).
